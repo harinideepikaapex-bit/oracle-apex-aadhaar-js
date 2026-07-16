@@ -1,0 +1,22 @@
+//Go to the CSS section in Page Designer. Add the following styles
+#aadhaar_input {
+
+  border: 2px solid #4caf50; /* Green border for valid input */
+
+  border-radius: 5px;
+
+  padding: 10px;
+
+  font-size: 16px;
+
+}
+
+#aadhaar_input:focus {
+
+  outline: none;
+
+  border-color: #2196f3; /* Blue border on focus */
+
+  box-shadow: 0 0 5px #2196f3;
+
+}
