@@ -1,0 +1,25 @@
+// In the Page Designer, go to the JavaScript section under the page properties.Add the following code to implement input masking and validation.
+
+document.addEventListener(‘DOMContentLoaded’, function () {
+
+  const aadhaarInput = document.getElementById(‘aadhaar_input’);
+
+  aadhaarInput.addEventListener(‘input’, function () {
+
+    this.value = this.value.replace(/[^0-9]/g, ”).slice(0, 12); // Restrict to 12 digits
+
+  });
+
+  aadhaarInput.addEventListener(‘blur’, function () {
+
+    if (this.value.length !== 12) {
+
+      alert(‘Please enter a valid 12-digit Aadhaar number.’);
+
+      this.focus();
+
+    }
+
+  });
+
+});
